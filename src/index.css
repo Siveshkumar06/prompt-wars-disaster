@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --bg-canvas: #FFFFFF;
+    --bg-card-green: #ECFDF5;
+    --bg-card-inset: #FFFFFF;
+    --border-green: #A7F3D0;
+    --accent-green: #15803D;
+    --text-primary: #0F291E;
+    --text-secondary: #3F5A4E;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color-scheme: light;
+    background-color: #FFFFFF;
+    color: #0F291E;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    color: #064E3B;
+  }
+
+  .font-mono, code, pre, .tabular-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #15803D;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Leaflet light & green controls */
+.leaflet-container {
+  background: #F0FDF4;
+  font-family: var(--font-sans);
+  color: #0F291E;
+}
+
+.leaflet-bar a {
+  background-color: #FFFFFF !important;
+  color: #064E3B !important;
+  border-color: #A7F3D0 !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: #ECFDF5 !important;
+  color: #15803D !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: #3F5A4E !important;
+  font-size: 11px !important;
+  border-top-left-radius: 4px;
+  border-top: 1px solid #A7F3D0;
+  border-left: 1px solid #A7F3D0;
+}
+
+.leaflet-control-attribution a {
+  color: #15803D !important;
+  font-weight: 500;
+}
+
+.leaflet-control-scale-line {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: #15803D !important;
+  color: #0F291E !important;
+  font-family: var(--font-mono) !important;
+  font-size: 11px !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #FFFFFF !important;
+  color: #0F291E !important;
+  border: 1px solid #A7F3D0;
+  box-shadow: 0 8px 20px rgba(6, 78, 59, 0.12) !important;
+}

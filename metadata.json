@@ -1,0 +1,6 @@
+{
+  "name": "AegisEO — Agentic Disaster Assessment & Response System",
+  "description": "Multimodal satellite and UAV disaster assessment, georeferencing, agentic spatial reasoning, and human-reviewed emergency response planning prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
